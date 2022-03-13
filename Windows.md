@@ -1,1 +1,1 @@
-![Windows](https://github.com/git-yusteven/tag/windows_icon.svg)
+![Windows](https://github.com/git-yusteven/tag/raw/main/windows_icon.svg)
