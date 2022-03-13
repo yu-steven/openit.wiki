@@ -1,2 +1,2 @@
-# Welcome to the openit wiki!
+## Welcome to the openit wiki!
 这里将由我来编写一些翻墙软件使用教程，鄙人文笔不好，将尽我所能讲明白各平台翻墙如何使用
