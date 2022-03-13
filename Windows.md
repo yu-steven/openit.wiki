@@ -1,2 +1,1 @@
-
-![Windows](https://user-images.githubusercontent.com/78414278/158048330-41538e89-6cf2-4b49-aa74-ded538192765.svg)
+![Windows](https://github.com/git-yusteven/tag/windows_icon.svg)
