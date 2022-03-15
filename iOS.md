@@ -15,7 +15,7 @@
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki2.jpg)
 3. 如果刚才复制了“订阅”，此时会出现如图所示的画面
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki3.jpg)
-如果没有出现上述界面点击此处了解如何引导至订阅界面
+如果没有出现上述界面点击此处了解[如何引导至订阅界面](https://github.com/git-yusteven/openit/wiki/iOS#如何引导至订阅界面)
 4. 点击红框处
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki4.jpg)
 5. 双击，粘贴上文复制的“订阅”点击完成
