@@ -22,8 +22,9 @@
 
 ![29C9E627-DC1F-44FC-A8A3-01D8E3F7A0E0](https://user-images.githubusercontent.com/78414278/158302689-07422b0b-9d07-4b9f-9459-af29ad948dd1.jpeg)
 6. 会回到上一层界面并显示
-![1271A9A7-CB28-4F5A-BE17-B0B380B2767F](https://user-images.githubusercontent.com/78414278/158305635-58aff57a-de4c-40c4-b129-a23f39ba54b4.png)
-![5E4C5C40-B9C2-4BB7-A486-13BF7515DD98](https://user-images.githubusercontent.com/78414278/158305714-81d2b587-67e6-4ad5-b743-8cc95954c8ba.png)
+
+//这里插入PS后的图片
+
 或者在显示“更新中”后出现如下图等提示，请检查您的网络是否可以连接互联网，不需要
 
 
