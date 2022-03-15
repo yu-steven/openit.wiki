@@ -1,5 +1,5 @@
 <div align="right">
-<img alt="Apple" width="150px" src="https://github.com/git-yusteven/tag/raw/main/apple_logo.svg" />
+<img alt="Apple" width="50px" src="https://github.com/git-yusteven/tag/raw/main/apple_logo.svg" />
 </div>
 
 >iOS部分的教程图片只适配手机尺寸，用电脑等大屏幕去看会引起不适
@@ -51,3 +51,4 @@
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki17.jpg)
 3. 出现如图，点击Subscribe，回到上层界面，可以进行后续步骤了
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki18.jpg)
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki3.jpg)
