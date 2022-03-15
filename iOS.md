@@ -12,7 +12,7 @@
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki2.jpg)
 3. 如果刚才复制了“订阅”，此时会出现如图所示的画面
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki3.jpg)
-如果没有出现上述界面点击此处引导至上述界面
+如果没有出现上述界面点击此处了解如何引导至订阅界面
 4. 点击红框处
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki4.jpg)
 5. 双击，粘贴上文复制的“订阅”点击完成
@@ -40,3 +40,11 @@
 
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki15.jpg)
 试一试YouTube等软件是否可以连接
+***
+## 如何引导至订阅界面
+1. 点击红框内任意一项
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki16.jpg)
+2. 如果没有复制其他“订阅”会出现下图内容，点击“类型”
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki17.jpg)
+3. 出现如图，点击Subscribe，回到上层界面，可以进行后续步骤了
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki18.jpg)
