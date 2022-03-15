@@ -50,5 +50,5 @@
 2. 如果没有复制其他“订阅”会出现下图内容，点击“类型”
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki17.jpg)
 3. 出现如图，点击Subscribe，回到上层界面，可以进行后续步骤了
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki18.jpg)
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki18.jpeg)
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki3.jpg)
