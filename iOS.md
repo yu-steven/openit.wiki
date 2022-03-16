@@ -44,7 +44,7 @@
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki15.jpg)
 试一试YouTube等软件是否可以连接
 ***
-## 如何引导至订阅界面
+## 如何引导至订阅界面 [返回](https://github.com/git-yusteven/openit/wiki/iOS#如果没有出现上述界面点击此处了解如何引导至订阅界面)
 1. 点击红框内任意一项
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki16.jpg)
 2. 如果没有复制其他“订阅”会出现下图内容，点击“类型”
