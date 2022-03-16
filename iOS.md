@@ -66,4 +66,4 @@
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki22.jpg)
 3. 点击“根据Ping排序”旁边的按钮
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki23.jpg)
-这将使节点根据延迟高低排序
+这将使节点根据延迟的高低排序
