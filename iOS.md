@@ -32,8 +32,9 @@
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki12.jpg)
 8. 向右滑动红框处条目
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki13.jpg)
-测试节点延迟，选择延迟最低的节点
+点击测试，测试节点延迟，选择延迟最低的节点
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki19.jpg)
+如何让节点按照延迟的由低到高的顺序排列？
 9. 点击红框处的按钮🔘开启VPN
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki14.jpg)
 10. 出现如下提示，依次点击「好」「允许」然后跳转到设置
