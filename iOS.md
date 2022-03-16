@@ -52,3 +52,4 @@
 3. 出现如图，点击Subscribe，回到上层界面，可以进行后续步骤了
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki18.jpeg)
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki3.jpg)
+[返回](https://github.com/git-yusteven/openit/wiki/iOS#如果没有出现上述界面点击此处了解如何引导至订阅界面)
