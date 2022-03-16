@@ -19,9 +19,11 @@
 4. 点击红框处
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki4.jpg)
 5. 双击，粘贴上文复制的“订阅”点击完成
+
 > 上文的“订阅”```https://cdn.jsdelivr.net/gh/git-yusteven/openit@main/https```
 
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki5.jpg)
+
 6. 会回到上一层界面并显示
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki6.jpg)
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki7.jpg)
@@ -36,7 +38,7 @@
 10. 出现如下提示，依次点击「好」「允许」然后跳转到设置
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki9.jpg)
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki10.jpg)
-11. 使用触控ID（iPhone 8以下机型）面容ID（iPhone全面屏机型）验证通过以添加VPN
+11. 使用触控ID（iPhone 8及以下机型）面容ID（iPhone全面屏机型）验证通过以添加VPN
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki11.jpg)
 12. 回到Shadowrocket，此时发现手机顶栏出现VPN图标
 > 出现此图标说明VPN已经连接成功
