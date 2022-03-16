@@ -57,7 +57,7 @@
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki18.jpeg)
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki3.jpg)
 [返回](https://github.com/git-yusteven/openit/wiki/iOS#如果没有出现上述界面点击此处了解如何引导至订阅界面)
-## 如何让节点按照延迟的由低到高的顺序排列? 返回
+## 如何让节点按照延迟的由低到高的顺序排列？ [返回](https://github.com/git-yusteven/openit/wiki/iOS#如何让节点按照延迟的由低到高的顺序排列)
 1. 进入Shadowrocket，点击设置
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki20.jpg)
 2. 进入设置，向上划动
