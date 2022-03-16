@@ -59,6 +59,11 @@
 [返回](https://github.com/git-yusteven/openit/wiki/iOS#如果没有出现上述界面点击此处了解如何引导至订阅界面)
 ## 如何让节点按照延迟的由低到高的顺序排列？
 1. 进入Shadowrocket，点击设置
-2. 进入设置，向下划动，点击“订阅”
-3. 点击“根据Ping排序”
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki20.jpg)
+2. 进入设置，向上划动
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki21.jpg)
+点击“订阅”
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki22.jpg)
+3. 点击“根据Ping排序”旁边的按钮
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki23.jpg)
 这将使节点根据延迟高低排序
