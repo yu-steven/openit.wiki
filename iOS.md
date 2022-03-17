@@ -29,7 +29,7 @@
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki24.jpg)
 保存成功
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki7.jpg)
-或者在显示“更新中”后出现如下图等提示，请检查您的网络是否可以连接互联网，**不需要开启VPN**
+或者在显示「更新中」后出现如下图等提示，请检查您的网络是否可以连接互联网，**不需要开启VPN**
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki8.jpg)
 7. 如果一切正常，会出现16个以DC命名的的节点
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki12.jpg)
@@ -54,7 +54,7 @@
 ## 如何引导至订阅界面 [返回](https://github.com/git-yusteven/openit/wiki/iOS#如果没有出现上述界面点击此处了解如何引导至订阅界面)
 1. 点击红框内任意一项
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki16.jpg)
-2. 如果没有复制其他“订阅”会出现下图内容，点击“类型”
+2. 如果没有复制其他「订阅」会出现下图内容，点击「类型」
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki17.jpg)
 3. 出现如图，点击Subscribe，回到上层界面，可以进行后续步骤了
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki18.jpeg)
@@ -65,8 +65,8 @@
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki20.jpg)
 2. 进入设置，向上划动
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki21.jpg)
-点击“订阅”
+点击「订阅」
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki22.jpg)
-3. 点击“根据Ping排序”旁边的按钮
+3. 点击「根据Ping排序」旁边的按钮
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki23.jpg)
 这将使节点根据延迟的高低排序
