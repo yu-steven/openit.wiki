@@ -8,23 +8,26 @@
 
 首先，进入Shadowrocket是什么也没有的
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki1.jpg)
-## 添加一个“订阅”
-1. 复制下面的链接，此链接叫“订阅”
+## 添加一个「订阅」
+1. 复制下面的链接，此链接叫「订阅」
 ```https://cdn.jsdelivr.net/gh/git-yusteven/openit@main/https```
 2. 点击红框处
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki2.jpg)
-3. 如果刚才复制了“订阅”，此时会出现如图所示的画面
+3. 如果刚才复制了「订阅」，此时会出现如图所示的画面
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki3.jpg)
 ##### 如果没有出现上述界面点击此处了解[如何引导至订阅界面](https://github.com/git-yusteven/openit/wiki/iOS#如何引导至订阅界面-返回)
 4. 点击红框处
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki4.jpg)
-5. 双击，粘贴上文复制的“订阅”点击完成
-> 上文的“订阅”```https://cdn.jsdelivr.net/gh/git-yusteven/openit@main/https```
+5. 双击，粘贴上文复制的「订阅」点击完成
+> 上文的「订阅」```https://cdn.jsdelivr.net/gh/git-yusteven/openit@main/https```
 
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki5.jpg)
 
 6. 会回到上一层界面并显示
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki6.jpg)
+点击「启动」,「订阅」可以后台更新
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki24.jpg)
+保存成功
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki7.jpg)
 或者在显示“更新中”后出现如下图等提示，请检查您的网络是否可以连接互联网，**不需要开启VPN**
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki8.jpg)
