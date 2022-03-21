@@ -31,7 +31,7 @@
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki7.jpg)
 或者在显示「更新中」后出现如下图等提示，请检查您的网络是否可以连接互联网，**不需要开启VPN**
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki8.jpg)
-7. 如果一切正常，会出现16个以DC命名的的节点
+7. 如果一切正常，会出现10个以DC命名的的节点以及众多以香港命名的节点
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki12.jpg)
 8. 向右滑动红框处条目
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki13.jpg)
