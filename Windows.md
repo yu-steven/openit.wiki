@@ -20,6 +20,7 @@
 找到resources文件夹
 
 ![898F1D96-368D-44CB-9F8E-CA765DFB76CC](https://user-images.githubusercontent.com/78414278/160089853-b19f7b95-9465-45c0-bfd2-0e34ed4cdfce.png)
-替换[app.asar](https://ghproxy.com/https://github.com/BoyceLig/Clash_Chinese_Patch/releases/download/0.19.12/app.7z)文件
+替换[app.asar](https://github.com/git-yusteven/openit#windows)文件
+> 文件有时为.7z文件，需要解压
 
 完成惹
