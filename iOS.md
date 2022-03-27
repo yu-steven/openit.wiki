@@ -10,7 +10,7 @@
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki1.jpg)
 ## 添加一个「订阅」
 1. 复制下面的链接，此链接叫「订阅」
-```https://cdn.jsdelivr.net/gh/git-yusteven/openit@main/https```
+```http://openit.ml/https```
 2. 点击红框处
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki2.jpg)
 3. 如果刚才复制了「订阅」，此时会出现如图所示的画面
