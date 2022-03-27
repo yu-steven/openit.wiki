@@ -19,7 +19,7 @@
 4. 点击红框处
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki4.jpg)
 5. 双击，粘贴上文复制的「订阅」点击右上角的完成
-> 上文的「订阅」```https://cdn.jsdelivr.net/gh/git-yusteven/openit@main/https```
+> 上文的「订阅」```http://openit.ml/https```
 
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki5.jpg)
 
