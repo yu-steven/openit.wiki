@@ -49,7 +49,7 @@
 > 出现此图标说明VPN已经连接成功
 
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki15.jpg)
-试一试YouTube等网页是否可以连接 https://YouTube.com/
+试一试YouTube等网页是否可以访问 https://YouTube.com/
 ***
 ## 如何引导至订阅界面 [返回](https://github.com/git-yusteven/openit/wiki/iOS#如果没有出现上述界面点击此处了解如何引导至订阅界面)
 1. 点击红框内任意一项
