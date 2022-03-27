@@ -18,7 +18,7 @@
 ##### 如果没有出现上述界面点击此处了解[如何引导至订阅界面](https://github.com/git-yusteven/openit/wiki/iOS#如何引导至订阅界面-返回)
 4. 点击红框处
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki4.jpg)
-5. 双击，粘贴上文复制的「订阅」点击完成
+5. 双击，粘贴上文复制的「订阅」点击右上角的完成
 > 上文的「订阅」```https://cdn.jsdelivr.net/gh/git-yusteven/openit@main/https```
 
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki5.jpg)
