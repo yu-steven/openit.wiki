@@ -5,6 +5,7 @@
 >iOS部分的教程图片只适配手机尺寸，用电脑等大屏幕去看会引起不适
 # Shadowrocket
 >**请更新至最新版Shadowrocket**
+<br>**教程历史悠久，可能有部分图片不符**
 
 首先，进入Shadowrocket是什么也没有的
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki1.jpg)
