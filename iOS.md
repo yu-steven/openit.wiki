@@ -1,9 +1,5 @@
-<div align="right">
-<img alt="Apple" width="50px" src="https://github.com/git-yusteven/tag/raw/main/apple_logo.svg" />
-</div>
-
+# Shadowrocket<div align="right"><img alt="Apple" width="50px" src="https://github.com/git-yusteven/tag/raw/main/apple_logo.svg" /></div>
 >iOS部分的教程图片只适配手机尺寸，用电脑等大屏幕去看会引起不适
-# Shadowrocket
 >**请更新至最新版Shadowrocket**
 ## 速成步骤
 1.关闭代理(VPN)
