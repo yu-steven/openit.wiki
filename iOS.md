@@ -18,7 +18,7 @@
 
 4.进入Shadowrocket，会自动“下载”并显示“完成”
 
-5.请从[这一步](https://github.com/yu-steven/openit/wiki/iOS#how-to-copy)开始以进行VPN的初始化
+5.[请从这一步开始以进行VPN的初始化](https://github.com/yu-steven/openit/wiki/iOS#how-to-copy)
 
 首先，进入Shadowrocket是什么也没有的
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki1.jpg)
