@@ -1,5 +1,3 @@
-
-
 # 如何汉化 Clash for Windows <div align="right"><img alt="Windows" width="80px" src="https://github.com/git-yusteven/tag/raw/main/windows_icon.svg" /></div>
 对于部分新用户来说，纯英文的界面确实有一些不太友好，但是我们可以通过很简单的操作来自行汉化Clash for Windows。以下操作需要在Clash未在运行的前提下进行：
 
