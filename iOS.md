@@ -10,7 +10,7 @@
 <br>https://dd.al/shadowrocket
 
 3.会出现一个窗口并询问
-*<br>在”Shadowrocket”中打开？*
+**<br>在”Shadowrocket”中打开？**
 
 点击“打开”会跳转到Shadowrocket
 
