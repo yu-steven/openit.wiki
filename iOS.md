@@ -11,8 +11,7 @@
 
 3.会出现一个窗口并询问
 **<br>在”Shadowrocket”中打开？**
-
-点击“打开”会跳转到Shadowrocket
+<br>点击“打开”会跳转到Shadowrocket
 
 4.进入Shadowrocket，会自动“下载”并显示“完成”
 
