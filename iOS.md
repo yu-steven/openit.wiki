@@ -18,8 +18,6 @@
 
 5.[请从这一步开始以进行VPN的初始化](https://github.com/yu-steven/openit/wiki/iOS#how-to-copy)
 
-首先，进入Shadowrocket是什么也没有的
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki1.jpg)
 ## 添加一个「订阅」
 1. 复制下面的链接，此链接叫「订阅」
 ```http://openit.ml/https```
