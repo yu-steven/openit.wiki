@@ -7,15 +7,15 @@
 1.关闭代理(VPN)
 
 2.点击链接➡️
-<br>https://dd.al/shadowrocket
+<br>https://suo.yt/ApA4A0J
 
 3.会出现一个窗口并询问
-**<br>在”Shadowrocket”中打开？**
+<br>**在”Shadowrocket”中打开？**
 <br>点击“打开”会跳转到Shadowrocket
 
 4.进入Shadowrocket，会自动“下载”并显示“完成”
 
-5.[请从这一步开始以进行VPN的初始化](https://github.com/yu-steven/openit/wiki/iOS#how-to-copy)
+5.[请继续第6到第12步以进行VPN的初始化](https://github.com/yu-steven/openit/wiki/iOS#how-to-copy)
 
 ## 添加一个「订阅」
 1. 复制下面的链接，此链接叫「订阅」
@@ -28,33 +28,31 @@
 4. 点击红框处
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki4.jpg)
 5. 双击，粘贴上文复制的「订阅」点击右上角的完成
-> 上文的「订阅」```http://openit.ml/https```
+> 上文的「订阅」`http://openit.ml/https`
 
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki5.jpg)
 ##### how to copy?
 
-6. 会回到上一层界面并显示
+6. 会回到上一层界面并询问是否后台更新
+<br>点击「启动」,「订阅」可以后台更新
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki6.jpg)
-点击「启动」,「订阅」可以后台更新
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki24.jpg)
-保存成功
+更新中
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki7.jpg)
-或者在显示「更新中」后出现如下图等提示，请检查您的网络是否可以连接互联网，**不需要开启VPN**
+保存成功
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki8.jpg)
-7. 如果一切正常，会出现103个以DC命名的节点
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki12.jpg)
-8. 向右滑动红框处条目
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki13.jpg)
-点击测试，测试节点延迟，选择延迟最低的节点
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki19.jpg)
-##### [如何让节点按照延迟的由低到高的顺序排列？](https://github.com/git-yusteven/openit/wiki/iOS#如何让节点按照延迟的由低到高的顺序排列-返回)
-9. 点击红框处的按钮🔘开启VPN
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki14.jpg)
-10. 出现如下提示，依次点击「好」「允许」然后跳转到设置
+或者在显示「更新中」后出现如下图等提示，请检查您的网络是否可以连接互联网，**不需要开启VPN**
+![Img]()
+7. 如果一切正常，会出现下图所示的节点
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki9.jpg)
+8. 向右滑动
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki10.jpg)
-11. 使用触控ID（iPhone 8及以下机型）面容ID（iPhone全面屏机型）验证通过以添加VPN
+9. 点击测试，会弹出一个窗口
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki11.jpg)
+10. 在弹出的窗口中依次点击「好」「允许」然后跳转到设置
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki12.jpg)
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki13.jpg)
+11. 使用触控ID（iPhone 8及以下机型）面容ID（iPhone全面屏机型）验证通过以添加VPN
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki14.jpg)
 12. 回到Shadowrocket，此时发现手机顶栏出现VPN图标
 > 出现此图标说明VPN已经连接成功
 
