@@ -4,3 +4,5 @@ Welcome to the openit wiki!
 先引用一个https://help.loliloli.live/
 
 这里将由我来编写一些翻墙软件使用教程，鄙人文笔不好，将尽我所能讲明白各平台翻墙软件如何使用
+
+https://direct.gfwservice.xyz/#/dashboard
