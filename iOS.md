@@ -30,33 +30,33 @@
 5. 双击，粘贴上文复制的「订阅」点击右上角的完成
 > 上文的「订阅」`http://openit.ml/https`
 
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki5.jpg)
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki5.jpeg)
 ##### how to copy?
 
 6. 会回到上一层界面并询问是否后台更新
 <br>点击「启动」,「订阅」可以后台更新
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki6.jpg)
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki6.jpeg)
 更新中
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki7.jpg)
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki7.jpeg)
 保存成功
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki8.jpg)
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki8.jpeg)
 或者在显示「更新中」后出现如下图等提示，请检查您的网络是否可以连接互联网，**不需要开启VPN**
 ![Img]()
 7. 如果一切正常，会出现下图所示的节点
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki9.jpg)
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki9.jpeg)
 8. 向右滑动
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki10.jpg)
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki10.jpeg)
 9. 点击测试，会弹出一个窗口
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki11.jpg)
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki11.jpeg)
 10. 在弹出的窗口中依次点击「好」「允许」然后跳转到设置
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki12.jpg)
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki13.jpg)
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki12.jpeg)
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki13.jpeg)
 11. 使用触控ID（iPhone 8及以下机型）面容ID（iPhone全面屏机型）验证通过以添加VPN
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki14.jpg)
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki14.jpeg)
 12. 回到Shadowrocket，此时发现手机顶栏出现VPN图标
 > 出现此图标说明VPN已经连接成功
 
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki15.jpg)
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki15.jpeg)
 试一试YouTube等网页是否可以访问 https://YouTube.com/
 ***
 ## 如何引导至订阅界面 [返回](https://github.com/git-yusteven/openit/wiki/iOS#如果没有出现上述界面点击此处了解如何引导至订阅界面)
@@ -70,7 +70,7 @@
 [返回](https://github.com/git-yusteven/openit/wiki/iOS#如果没有出现上述界面点击此处了解如何引导至订阅界面)
 ## 如何让节点按照延迟的由低到高的顺序排列？ [返回](https://github.com/git-yusteven/openit/wiki/iOS#如何让节点按照延迟的由低到高的顺序排列)
 1. 进入Shadowrocket，点击设置
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki20.jpg)
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki20.jpeg)
 2. 进入设置，向上划动
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki21.jpg)
 点击「订阅」
