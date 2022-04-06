@@ -40,8 +40,9 @@
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki7.jpeg)
 保存成功
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki8.jpeg)
-或者在显示「更新中」后出现如下图等提示，请检查您的网络是否可以连接互联网，**不需要开启VPN**
-![Img]()
+或者在显示「更新中」后出现如下图等提示，请检查您的网络是否可以连接互联网
+<br>**不需要开启VPN**
+![B1E5B5A0-7771-4B0D-BE43-11E1DBE4942D](https://user-images.githubusercontent.com/78414278/161928785-33d853a5-725b-4951-b703-df3a57322f25.jpeg)
 7. 如果一切正常，会出现下图所示的节点
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki9.jpeg)
 8. 向右滑动
@@ -56,7 +57,6 @@
 12. 回到Shadowrocket，此时发现手机顶栏出现VPN图标
 > 出现此图标说明VPN已经连接成功
 
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki15.jpeg)
 试一试YouTube等网页是否可以访问 https://YouTube.com/
 ***
 ## 如何引导至订阅界面 [返回](https://github.com/git-yusteven/openit/wiki/iOS#如果没有出现上述界面点击此处了解如何引导至订阅界面)
