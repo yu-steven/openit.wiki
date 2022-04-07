@@ -33,11 +33,11 @@
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki5.jpeg)
 ##### how to copy?
 
-6. 会回到上一层界面并询问是否后台更新
+6. 会回到上一层界面并显示“更新中”
+![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki7.jpeg)
+接着“询问是否允许后台更新”
 <br>点击「启动」,「订阅」可以后台更新
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki6.jpeg)
-更新中
-![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki7.jpeg)
 保存成功
 ![Img](https://github.com/git-yusteven/openit/raw/main/images/wiki8.jpeg)
 或者在显示「更新中」后出现如下图等提示，请检查您的网络是否可以连接互联网
