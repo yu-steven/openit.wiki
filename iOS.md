@@ -54,10 +54,8 @@
 ![DEB7EA1E-26D4-4125-B432-7036244D462C](https://user-images.githubusercontent.com/78414278/162120017-f5fa8119-2295-4705-8ce2-073913510191.jpeg)
 11. 使用触控ID（iPhone 8及以下机型）面容ID（iPhone全面屏机型）验证通过以添加VPN
 ![33976EE7-E074-407F-8199-1E6BE3246C93](https://user-images.githubusercontent.com/78414278/162120060-a76ac77b-c8f8-412e-a992-f39f00adaeaf.jpeg)
-12. 回到Shadowrocket，此时发现手机顶栏出现VPN图标
-> 出现此图标说明VPN已经连接成功
-
-试一试YouTube等网页是否可以访问 https://YouTube.com/
+12. 回到Shadowrocket，此时发现手机顶栏出现VPN图标，出现此图标说明VPN已经连接成功
+<br>试一试YouTube等网页是否可以访问 https://YouTube.com/
 ***
 ## 如何引导至订阅界面 [返回](https://github.com/git-yusteven/openit/wiki/iOS#如果没有出现上述界面点击此处了解如何引导至订阅界面)
 1. 点击红框内任意一项
