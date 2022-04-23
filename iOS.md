@@ -2,8 +2,8 @@
 
 # Shadowrocket
 >iOS部分的教程图片只适配手机尺寸
-<br>用电脑等大屏幕去看会引起不适
-><br>**请更新至最新版Shadowrocket**
+用电脑等大屏幕去看会引起不适
+<br>**请更新至最新版Shadowrocket**
 ## 快速开始
 1.关闭代理(VPN)
 
