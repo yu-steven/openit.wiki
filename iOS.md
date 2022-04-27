@@ -1,15 +1,19 @@
 <div align="center"><img alt="Apple" width="300" src="https://github.com/git-yusteven/tag/raw/main/apple_logo.svg" /></div>
 
 # Shadowrocket
->iOS部分的教程图片只适配手机尺寸
-用电脑等大屏幕去看会引起不适
-部分图片细节处有差异
-<br>**请更新至最新版Shadowrocket**
+
+::: warning 注意
+iOS部分的教程图片只适配手机尺寸，用电脑等大屏幕去看会引起不适 部分图片细节处有差异
+:::
+
+::: tip 提示
+**请更新至最新版Shadowrocket**
+:::
+
 ## 快速开始
 1.关闭代理(VPN)
 
-2.点击链接➡️
-<br>https://suo.yt/ApA4A0J
+2.[👉点击这里👈](https://suo.yt/ApA4A0J)
 
 3.会出现一个窗口并询问
 <br>**在”Shadowrocket”中打开？**
@@ -17,7 +21,7 @@
 
 4.进入Shadowrocket，会自动“下载”并显示“完成”
 
-5.[请继续第6到第12步以进行VPN的初始化](https://github.com/yu-steven/openit/wiki/iOS#how-to-copy)
+5.[请继续第6到第12步以进行VPN的初始化](#how-to-copy)
 
 ## 添加一个「订阅」
 1. 复制下面的链接，此链接叫「订阅」
@@ -27,7 +31,7 @@
 
 3. 如果刚才复制了「订阅」，此时会出现如图所示的画面
 ![162119214-a2b834cb-d06c-43af-a618-6516a94a41e3](https://user-images.githubusercontent.com/78414278/162119214-a2b834cb-d06c-43af-a618-6516a94a41e3.jpeg)
-##### 如果没有出现上述界面点击此处了解[如何引导至订阅界面](https://github.com/git-yusteven/openit/wiki/iOS#如何引导至订阅界面-返回)
+##### 如果没有出现上述界面点击此处了解[如何引导至订阅界面](#如何引导至订阅界面-返回)
 4. 点击红框处
 ![30E728B3-47DC-481F-8515-38F936CC421C](https://user-images.githubusercontent.com/78414278/162119332-c75ce7a8-5862-4d1b-ac9b-e23bee9b83b9.jpeg)
 5. 双击，粘贴上文复制的「订阅」点击右上角的完成
@@ -56,10 +60,11 @@
 ![DEB7EA1E-26D4-4125-B432-7036244D462C](https://user-images.githubusercontent.com/78414278/162120017-f5fa8119-2295-4705-8ce2-073913510191.jpeg)
 11. 使用触控ID（iPhone 8及以下机型）面容ID（iPhone全面屏机型）验证通过以添加VPN
 ![33976EE7-E074-407F-8199-1E6BE3246C93](https://user-images.githubusercontent.com/78414278/162120060-a76ac77b-c8f8-412e-a992-f39f00adaeaf.jpeg)
-12. 回到Shadowrocket，此时发现手机顶栏出现VPN图标，出现此图标说明VPN已经连接成功
-<br>试一试YouTube等网页是否可以访问 https://YouTube.com/
+12. 回到Shadowrocket，选择延迟较低的节点，此时发现手机顶栏出现VPN图标，出现此图标说明VPN已经连接成功
+##### [如何让节点按照延迟的由低到高的顺序排列?](#如何让节点按照延迟的由低到高的顺序排列-返回)
+<br>试一试Google等网页是否可以访问 https://Google.com
 ***
-## 如何引导至订阅界面 [返回](https://github.com/git-yusteven/openit/wiki/iOS#如果没有出现上述界面点击此处了解如何引导至订阅界面)
+## 如何引导至订阅界面 [返回](#如果没有出现上述界面点击此处了解如何引导至订阅界面)
 1. 点击红框内任意一项
 ![D278B7E7-49ED-4F26-84CF-A092ACC9E6AE](https://user-images.githubusercontent.com/78414278/162120113-60f8a5f4-6dc3-4da6-a323-c381a6417932.jpeg)
 2. 如果没有复制其他「订阅」会出现下图内容，点击「类型」
@@ -67,8 +72,8 @@
 3. 出现如图，点击Subscribe，回到上层界面，可以进行后续步骤了
 ![21C9C1A9-6A2F-444B-B840-95622CC6F9BA](https://user-images.githubusercontent.com/78414278/162120283-9f83b774-f779-4385-bd1b-866cfa412241.jpeg)
 ![162119214-a2b834cb-d06c-43af-a618-6516a94a41e3](https://user-images.githubusercontent.com/78414278/162119214-a2b834cb-d06c-43af-a618-6516a94a41e3.jpeg)
-[返回](https://github.com/git-yusteven/openit/wiki/iOS#如果没有出现上述界面点击此处了解如何引导至订阅界面)
-## 如何让节点按照延迟的由低到高的顺序排列？ [返回](https://github.com/git-yusteven/openit/wiki/iOS#如何让节点按照延迟的由低到高的顺序排列)
+[返回](#如果没有出现上述界面点击此处了解如何引导至订阅界面)
+## 如何让节点按照延迟的由低到高的顺序排列？ [返回](#如何让节点按照延迟的由低到高的顺序排列)
 1. 进入Shadowrocket，点击设置
 ![0E9ECEFB-4945-46E9-A8C8-7A3BA667589D](https://user-images.githubusercontent.com/78414278/162120583-3235e85e-6cc9-4fe0-afbd-d356c7365d1e.jpeg)
 2. 进入设置，向上划动
@@ -78,3 +83,4 @@
 3. 点击「根据Ping排序」旁边的按钮
 ![010D3AA9-DF63-4FF7-84BD-14D0F2515213](https://user-images.githubusercontent.com/78414278/162120727-a89bab10-2de7-4b24-919b-4fd68126052f.jpeg)
 这将使节点根据延迟的高低排序
+[返回](#如何让节点按照延迟的由低到高的顺序排列)
