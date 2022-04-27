@@ -16,7 +16,7 @@ iOS部分的教程图片只适配手机尺寸，用电脑等大屏幕去看会�
 2.[👉点击这里👈](https://suo.yt/ApA4A0J)
 
 3.会出现一个窗口并询问
-<br>**在”Shadowrocket”中打开此页？**
+<br>**在”Shadowrocket”中打开？**
 <br>点击“打开”会跳转到Shadowrocket
 
 4.进入Shadowrocket，会自动“下载”并显示“完成”
