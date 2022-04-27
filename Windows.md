@@ -1,4 +1,4 @@
-<div align="right"><img alt="Windows" width="80px" src="https://github.com/git-yusteven/tag/raw/main/windows_icon.svg" /></div>
+<div align="right"><img alt="Windows" width="80px" src="https://gitlab.com/yu-steven/tag/-/raw/main/windows_icon.svg" /></div>
 
 # 如何汉化<br>Clash for Windows
 
