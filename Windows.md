@@ -8,7 +8,7 @@
 点击下载，然后用它替换掉原来的app.asar文件。
 替换完成之后运行软件即可看到效果。
 
-如果下载的是便携版的Clash for Windows，直接找到resources文件夹进行替换操作即可。
+如果下载的是便携版的Clash for Windows，直接按照`Clash for Windows\resources\app.asar`路径找到原`app.asar`文件进行进行替换操作即可。
 
 > 汉化需要下载对应版本的汉化文件哦，不同版本之间混用可能会造成一些麻烦。
 
