@@ -2,7 +2,7 @@
 
 # 如何汉化<br>Clash for Windows
 
-对于部分新用户来说，纯英文的界面确实有一些不太友好，但是我们可以通过很简单的操作来自行汉化Clash for Windows。以下操作需要在Clash未在运行的前提下进行：
+对于部分新用户来说，纯英文的界面确实有一些不太友好，但是我们可以通过很简单的操作来自行汉化Clash for Windows: **首先退出软件**
 
 如果是安装版的Clash，那么可以对着桌面图标单击右键，选择打开文件所在位置，即可找到clash主程序所在的Clash for Windows文件夹。然后双击进入resources文件夹，找到app.asar这个文件。
 点击下载，然后用它替换掉原来的app.asar文件。
