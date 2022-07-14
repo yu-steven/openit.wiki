@@ -8,7 +8,7 @@
 ## 快速开始
 1.关闭代理(VPN)
 
-2.[👉点击这里👈](https://suo.yt/ApA4A0J)
+2.[👉点击这里👈](https://suo.yt/bPfo88u)
 
 3.会出现一个窗口并询问
 <br>**在”Shadowrocket”中打开？**
