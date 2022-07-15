@@ -56,6 +56,8 @@
 11. 使用触控ID（iPhone 8及以下机型）面容ID（iPhone全面屏机型）验证通过以添加VPN
 ![33976EE7-E074-407F-8199-1E6BE3246C93](https://user-images.githubusercontent.com/78414278/162120060-a76ac77b-c8f8-412e-a992-f39f00adaeaf.jpeg)
 12. 验证完后会自动跳回到Shadowrocket，选择延迟较低的节点，此时发现手机顶栏出现VPN图标，出现此图标说明VPN已经连接成功
+![2D7758D7-D502-4E8D-A883-5CCBC05AFD5F](https://user-images.githubusercontent.com/78414278/179173059-13d5e7e2-04ff-4367-9ce0-028f22de4370.jpeg)
+
 ##### [如何让节点按照延迟的由低到高的顺序排列?](#如何让节点按照延迟的由低到高的顺序排列-返回)
 <br>试一试Google等网页是否可以访问 https://Google.com
 ***
