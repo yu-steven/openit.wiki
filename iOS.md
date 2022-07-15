@@ -2,25 +2,32 @@
 
 # Shadowrocket
 
-> iOS部分的教程图片只适配手机尺寸，用电脑等大屏幕去看会引起不适 部分图片细节处有差异
+::: warning 注意
+iOS部分的教程图片只适配手机尺寸，用电脑等大屏幕去看会引起不适 部分图片细节处有差异
+:::
+
+::: tip 提示
 **请更新至最新版Shadowrocket**
+:::
 
 ## 快速开始
 1.关闭代理(VPN)
 
-2.[👉点击这里👈](https://suo.yt/bPfo88u)
+2.[👉点击这里👈](https://suo.yt/LaUUmrj)
 
 3.会出现一个窗口并询问
-<br>**在”Shadowrocket”中打开？**
+<br>**在”Shadowrocket”中打开**
 <br>点击“打开”会跳转到Shadowrocket
 
 4.进入Shadowrocket，会自动“下载”并显示“完成”
 
 5.[请继续第6到第12步以进行VPN的初始化](#how-to-copy)
 
+### [Shadowrocket 购买地址](https://fk.myue.cc/buy/5)
+
 ## 添加一个「订阅」
 1. 复制下面的链接，此链接叫「订阅」
-```http://openit.ml/https```
+```http://openit.daycat.space/https```
 2. 点击红框处
 ![162119131-0af29d68-fddb-4f5a-b097-b0f7dcc44d7e](https://user-images.githubusercontent.com/78414278/162119131-0af29d68-fddb-4f5a-b097-b0f7dcc44d7e.jpeg)
 
@@ -30,7 +37,7 @@
 4. 点击红框处
 ![30E728B3-47DC-481F-8515-38F936CC421C](https://user-images.githubusercontent.com/78414278/162119332-c75ce7a8-5862-4d1b-ac9b-e23bee9b83b9.jpeg)
 5. 双击，粘贴上文复制的「订阅」点击右上角的完成
-> 上文的「订阅」`http://openit.ml/https`
+> 上文的「订阅」`http://openit.daycat.space/https`
 
 ![6FB830F3-0B07-46C1-8A1A-83FEBF5DC03A](https://user-images.githubusercontent.com/78414278/162119462-21829b4c-bd0d-4d02-810a-91b774f77bec.jpeg)
 ##### how to copy?
@@ -55,10 +62,10 @@
 ![DEB7EA1E-26D4-4125-B432-7036244D462C](https://user-images.githubusercontent.com/78414278/162120017-f5fa8119-2295-4705-8ce2-073913510191.jpeg)
 11. 使用触控ID（iPhone 8及以下机型）面容ID（iPhone全面屏机型）验证通过以添加VPN
 ![33976EE7-E074-407F-8199-1E6BE3246C93](https://user-images.githubusercontent.com/78414278/162120060-a76ac77b-c8f8-412e-a992-f39f00adaeaf.jpeg)
-12. 验证完后会自动跳回到Shadowrocket，选择延迟较低的节点，此时发现手机顶栏出现VPN图标，出现此图标说明VPN已经连接成功
+12. 回到Shadowrocket，选择延迟较低的节点，此时发现手机顶栏出现VPN图标，出现此图标说明VPN已经连接成功
 ![51A3A085-F140-47DE-8AA5-769582CB3EF2](https://user-images.githubusercontent.com/78414278/179173486-e52a37ee-4a8c-4399-9ca7-8210a499d4a9.jpeg)
+<br>试一试Google等网页是否可以访问 Google.com
 ##### [如何让节点按照延迟的由低到高的顺序排列?](#如何让节点按照延迟的由低到高的顺序排列-返回)
-<br>试一试Google等网页是否可以访问 https://Google.com
 ***
 ## 如何引导至订阅界面 [返回](#如果没有出现上述界面点击此处了解如何引导至订阅界面)
 1. 点击红框内任意一项
