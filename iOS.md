@@ -57,7 +57,6 @@
 ![33976EE7-E074-407F-8199-1E6BE3246C93](https://user-images.githubusercontent.com/78414278/162120060-a76ac77b-c8f8-412e-a992-f39f00adaeaf.jpeg)
 12. 验证完后会自动跳回到Shadowrocket，选择延迟较低的节点，此时发现手机顶栏出现VPN图标，出现此图标说明VPN已经连接成功
 ![51A3A085-F140-47DE-8AA5-769582CB3EF2](https://user-images.githubusercontent.com/78414278/179173486-e52a37ee-4a8c-4399-9ca7-8210a499d4a9.jpeg)
-
 ##### [如何让节点按照延迟的由低到高的顺序排列?](#如何让节点按照延迟的由低到高的顺序排列-返回)
 <br>试一试Google等网页是否可以访问 https://Google.com
 ***
@@ -70,6 +69,7 @@
 ![21C9C1A9-6A2F-444B-B840-95622CC6F9BA](https://user-images.githubusercontent.com/78414278/162120283-9f83b774-f779-4385-bd1b-866cfa412241.jpeg)
 ![162119214-a2b834cb-d06c-43af-a618-6516a94a41e3](https://user-images.githubusercontent.com/78414278/162119214-a2b834cb-d06c-43af-a618-6516a94a41e3.jpeg)
 [返回](#如果没有出现上述界面点击此处了解如何引导至订阅界面)
+***
 ## 如何让节点按照延迟的由低到高的顺序排列？ [返回](#如何让节点按照延迟的由低到高的顺序排列)
 1. 进入Shadowrocket，点击设置
 ![0E9ECEFB-4945-46E9-A8C8-7A3BA667589D](https://user-images.githubusercontent.com/78414278/162120583-3235e85e-6cc9-4fe0-afbd-d356c7365d1e.jpeg)
