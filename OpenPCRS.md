@@ -1,4 +1,4 @@
-*IOpenPCRS = PCRS = Proxypool + Clashcheck + Remove&Remake + Subconverter*I
+**OpenPCRS = PCRS = Proxypool + Clashcheck + Remove&Remake + Subconverter**
 
 PCRS支持 macOS(ARM/x86_64) Windows(x86_64) Linux(x86_64)
 
