@@ -20,4 +20,4 @@ PCRS支持 macOS(ARM/x86_64) Windows(x86_64) Linux(x86_64)
 
 注意⚠️: 
 <br>① 如果因故异常停止需要手动输入 ps 命令查看clash的进程并kill掉（重要）
-<br>② 可自行使用名为 input.yaml的文件输入到openit/utils/clashcheck进行筛选或调整clashcheck中的config.yaml配置文件以引用网络中的clash配置文件
+<br>② 可自行使用名为 input.yaml 的文件输入到 openit/utils/clashcheck 进行筛选或输入一个网络上的clash标准配置文件 到clashcheck 中 config.yaml 里的 source: 项以引用网络中的clash配置文件
