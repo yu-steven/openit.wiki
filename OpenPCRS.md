@@ -9,9 +9,9 @@ PCRS支持 macOS(ARM/x86_64) Windows(x86_64) Linux(x86_64)
 <br>④ 国内网络环境(必要)
 
 输入输出: 
-<br>① 节点池openit/utils/pool/config.yaml 作为输入 自行可添加标准Clash配置文件(自带一些节点池)  输出 output.yaml
+<br>① 节点池openit/utils/pool/config.yaml 作为输入 自行可添加标准Clash配置文件(自带一些节点池)  <br>输出 output.yaml
 <br>② 筛选来源配置文件 openit/utils/clashcheck/config.yaml 
-输入input.yaml , 输出check.yaml
+<br>输入input.yaml , 输出check.yaml
 
 使用方法: 
 <br>① 搜集 cd ./openit/utils/pool/ && python main.py
