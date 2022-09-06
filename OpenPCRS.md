@@ -8,17 +8,17 @@ PCRS支持 macOS(ARM/x86_64) Windows(x86_64) Linux(x86_64)
 <br>③ 在openit/utils/pool/ 和 openit/utils/clashcheck/ 中 pip install -r requirements.txt (必要)
 <br>④ 国内网络环境(必要)
 
-主要功能: 
-① openit/utils/pool/ 适用于搜集节点
-② openit/utils/clashcheck/ 适用于筛选节点
-③ openit/utils/rm/ 适用于节点去重和重命名
+主要功能: (未提及是其他用处)
+<br>① openit/utils/pool/ 适用于搜集节点
+<br>② openit/utils/clashcheck/ 适用于筛选节点
+<br>③ openit/utils/rm/ 适用于节点去重和重命名
 
-输入输出: 
+输入输出: (持续补充)
 <br>① 节点池openit/utils/pool/config.yaml 作为输入 自行可添加标准Clash配置文件(自带一些节点池)  <br>输出 output.yaml
 <br>② 筛选来源配置文件 openit/utils/clashcheck/config.yaml 
 <br>输入input.yaml , 输出check.yaml
 
-使用方法: 
+使用方法: (持续补充)
 <br>① 搜集 cd ./openit/utils/pool/ && python main.py
 <br>② 筛选 cd ./openit/utils/clashcheck/ && python main.py
 <br>③ 注意搜集后需要将openit/utils/pool/output.yaml 移动到 openit/utils/clashcheck/input.yaml 以便筛选，具体命令 mv ./openit/utils/pool/output.yaml ./openit/utils/clashcheck/input.yaml
