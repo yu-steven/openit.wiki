@@ -7,6 +7,6 @@ Welcome to the openit wiki!
 
 ====================================
 
-关于 openit 的节点全自动化OpenPCRS系统的介绍
+关于 openit 的订阅全自动化OpenPCRS系统的介绍
 https://github.com/yu-steven/openit/wiki/OpenPCRS
 
