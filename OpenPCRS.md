@@ -24,5 +24,5 @@ PCRS支持 macOS(ARM/x86_64) Windows(x86_64) Linux(x86_64)
 <br>③ 注意搜集后需要将openit/utils/pool/output.yaml 移动到 openit/utils/clashcheck/input.yaml 以便筛选，具体命令 mv ./openit/utils/pool/output.yaml ./openit/utils/clashcheck/input.yaml
 
 注意⚠️: 
-<br>① 如果因故异常停止需要手动输入 ps 命令查看clash的进程并kill掉（重要）
-<br>② 可自行使用名为 input.yaml 的文件输入到 openit/utils/clashcheck/ 进行筛选或输入一个网络上的clash标准配置文件 (https://example.com/example.yaml / https://example.com/example) 到clashcheck 中 config.yaml 里的 source: 项以引用网络中的clash配置文件
+<br>① 如果因故异常终止需要手动输入 ps 命令查看clash的进程并kill掉（重要） 
+<br>② 可自行使用名为 input.yaml 的文件输入到 openit/utils/clashcheck/ 进行筛选或输入一个网络上的clash标准配置文件 (https://example.com/example.yaml / https://example.com/example) 到clashcheck 中 config.yaml 里的 source: 项以引用并筛选网络中的clash配置文件
