@@ -8,4 +8,5 @@ Welcome to the openit wiki!
 ====================================
 
 关于 openit 的节点搜集筛选的OpenPCRS系统的介绍
+https://github.com/yu-steven/openit/wiki/OpenPCRS
 
